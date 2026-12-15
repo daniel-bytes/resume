@@ -1,8 +1,10 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <title>Daniel Battaglia</title>
-    <link rel="stylesheet" href="/style.css" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Daniel Battaglia — Principal Engineer</title>
+    <link rel="stylesheet" href="/style.css">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -11,235 +13,142 @@
   <body>
     <header>
       <h1>Daniel Battaglia</h1>
+      <nav aria-label="Profiles">
+        <a href="https://github.com/daniel-bytes/">GitHub</a>
+        <a href="https://www.linkedin.com/in/daniel-battaglia-449375b/">LinkedIn</a>
+      </nav>
       {{ #show_address_section }}
-      <div class="item">
-        <div class="address">
-          301 East 48th St, 11C
-          <br/>
-          New York, NY 10017
-        </div>
-        <div class="info">
-          212.731.9230
-          <br/>
-          daniels.bytes@gmail.com
-        </div>
-      </div>
+      <address>
+        301 East 48th St, 11C, New York, NY 10017
+        <a href="tel:+12127319230">212.731.9230</a>
+        <a href="mailto:daniels.bytes@gmail.com">daniels.bytes@gmail.com</a>
+      </address>
       {{ /show_address_section }}
-      </p>
     </header>
 
-    <section id="skills">
-      <h2>Core Competencies</h2>
-      <div class="item">
-        Principal Engineer specializing in identity and access management (IAM), distributed systems, and backend architecture.
-        Technical leadership across authentication, authorization, and single sign-on, with a focus on IAM for agentic AI products
-        and helping engineering teams adopt modern agentic coding practices.
-      </div>
+    <main>
+      <p class="intro">
+        I’m a <strong>Principal Engineer</strong> specializing in distributed systems. At ClickUp,
+        I lead backend engineering for identity and access management (IAM).
+      </p>
 
-      <h2>Languages</h2>
-      <div class="item">
-        Scala, TypeScript, JavaScript, Ruby, C#, C++, Python, SQL
-      </div>
+      <dl id="skills">
+        <dt>Languages</dt>
+        <dd>Scala, TypeScript, JavaScript, Ruby, C#, C++, Python, SQL</dd>
+        <dt>Technologies</dt>
+        <dd>Temporal, Akka, RabbitMQ, PostgreSQL, SQL Server, MongoDB, Redis, Elasticsearch, Docker, AWS, Heroku, .NET Core</dd>
+      </dl>
 
-      <h2>Technologies and Frameworks</h2>
-      <div class="item">
-        PostgreSQL, SQL Server, MongoDB, Redis, Elasticsearch, RabbitMQ, Docker, .Net Core, Akka, AWS, Heroku
-      </div>
-      <br/>
-      <hr/>
-      
-    </section>
-    
-    <section id="experience">
-      <h2>Experience</h2>
+      <section id="experience">
+        <h2>Experience</h2>
+        <article>
+          <h3>ClickUp</h3>
+          <p class="role">Principal Engineer <span>Aug 2025 – Present</span></p>
+          <p class="role">Staff Software Engineer <span>Jul 2022 – Aug 2025</span></p>
+          <ul>
+            <li>Lead the design and development of ClickUp’s new authorization engine for microservices.</li>
+            <li>Design and build identity and access controls for ClickUp’s AI agents.</li>
+            <li>Guide platform design as a member of the Backend Architecture Guild.</li>
+            <li>Help engineering teams adopt AI coding agents.</li>
+          </ul>
+        </article>
 
-      <div class="item">
-        <div class="company">ClickUp</div>
-        <div class="position">Principal Engineer</div>
-        <div class="dates">Aug 2025 - Present</div>
-        <div class="clear-float"></div>
-        <div class="position">Staff Software Engineer</div>
-        <div class="dates">July 2022 - Aug 2025</div>
-        <ul>
-          <li>
-            Serve as backend technical lead for identity and access management across ClickUp.
-          </li>
-          <li>
-            Lead architecture, technical design, and development of ClickUp's next-generation authorization
-            engine for its microservices architecture.
-          </li>
-          <li>
-            Drive IAM architecture and development for ClickUp's agentic AI products.
-          </li>
-          <li>
-            Contribute to backend architectural direction as a member of the Backend Architecture Guild.
-          </li>
-          <li>
-            Help engineering teams adopt modern agentic coding practices and build proficiency with AI coding agents.
-          </li>
-        </ul>
-      </div>
-      
-      <div class="item">
-        <div class="company">Elastic</div>
-        <div class="position">Principal Software Engineer</div>
-        <div class="dates">Feb 2018 - July 2022</div>
-        <ul>
-          <li>
-            Principal engineer on Elastic Cloud's Platform team
-          </li>
-          <li>
-            Designed, architected and implemented several core features to the Elastic Cloud platform,
-            including a major rewrite of the platform's authentication system in order to support
-            external authentication providers, single sign-on, multi-factor authentication and 
-            fine-grained access control
-          </li>
-          <li>
-            Performed regular code and architecture reviews for both new features and bug fixes
-          </li>
-        </ul>
-      </div>
-      
-      <div class="item">
-        <div class="company">Kontena, Inc</div>
-        <div class="position">Software Engineer / Architect</div>
-        <div class="dates">Feb 2017 - Feb 2018</div>
-        <ul>
-          <li>
-            Played a pivotal role in the design and implementation of an event-driven microservices architecture for the
-            Kontena Cloud platform, expanding on the initial Ruby on Rails monolithic application
-          </li>
-          <li>
-            Designed and developed a microservice used for realtime usage metering, to support billing for Kontena Cloud's
-            various commercial services, such as hosted Docker registries, compute nodes and managed Kontena
-            platforms
-          </li>
-          <li>
-            Designed and implemented the backend for Kontena Cloud's realtime web-based management terminal
-            shell, executing end user commands inside Docker containers connected to the browser over websockets
-          </li>
-        </ul>
-      </div>
+        <article>
+          <h3>Elastic</h3>
+          <p class="role">Principal Software Engineer <span>Feb 2018 – Jul 2022</span></p>
+          <ul>
+            <li>Rewrote Elastic Cloud’s authentication system to support external identity providers, single sign-on, multifactor authentication, and fine-grained access control.</li>
+            <li>Reviewed code and architecture on the Elastic Cloud Platform team.</li>
+          </ul>
+        </article>
 
-      <div class="item">
-        <div class="company">TMP Worldwide</div>
-        <div class="position">Software Architect</div>
-        <div class="dates">Feb 2012 - Sept 2015</div>
-        <div class="clear-float"></div>
-        <div class="position">Lead Architect</div>
-        <div class="dates">Jan 2016 - Feb 2017</div>
-        <ul>
-          <li>Researched and implemented new technologies and patterns for improving the software platform, 
-            such as microservice architecture, actor model, and containerization </li>
-          <li>Developed core shared application frameworks for performing common development tasks, such as authentication, authorization and organizational hierarchy traversal</li>
-          <li>Created a robust asynchronous application messaging solution using RabbitMQ</li> 
-        </ul>
-      </div>
-      <div>&nbsp;</div>
-      <div class="item">
-        <div class="company">ADP Lifion</div>
-        <div class="position">Technical Architect</div>
-        <div class="dates">Sept 2015 - Jan 2016</div>
-        <ul>
-          <li>Worked as part of an agile team responsible for building a new authorization microservice for the
-            company's next-generation software platform</li>
-          <li>Researched potential data storage and data pipeline technologies for handling a large volume of
-            transactional data, including Couchbase and MongoDB for storage and Apache Samza / Kafka
-            for a data pipeline </li>
-        </ul>
-      </div>
+        <article>
+          <h3>Kontena, Inc.</h3>
+          <p class="role">Software Engineer / Architect <span>Feb 2017 – Feb 2018</span></p>
+          <ul>
+            <li>Extended Kontena Cloud’s Rails monolith with event-driven microservices.</li>
+            <li>Developed a real-time metering service to bill customers for registry and compute usage.</li>
+            <li>Built the backend for a web terminal that connected to Docker containers over WebSockets.</li>
+          </ul>
+        </article>
 
-      <div class="item">
-        <div class="company">Centris Group, LLC</div>
-        <div class="position">Release Engineer</div>
-        <div class="dates">April 2008 - Sept 2008</div>
-        <div class="clear-float"></div>
-        <div class="position">Software Developer</div>
-        <div class="dates">Sept 2010 - Feb 2012</div>
-        <ul>
-          <li>Developed new product features for a large-scale education industry web application, deployed across multiple production environments</li>
-          <li>Built and maintained the company’s automated build and deployment systems for a suite of .Net web applications</li>
-        </ul>
-      </div>
+        <article>
+          <h3>TMP Worldwide</h3>
+          <p class="role">Lead Architect <span>Jan 2016 – Feb 2017</span></p>
+          <p class="role">Software Architect <span>Feb 2012 – Sep 2015</span></p>
+          <ul>
+            <li>Built shared frameworks for authentication, authorization, and traversing organizational hierarchies.</li>
+            <li>Built an asynchronous messaging system with RabbitMQ.</li>
+          </ul>
+        </article>
 
-      <div class="item">
-        <div class="company">ConEst Software Systems</div>
-        <div class="position">Software Developer</div>
-        <div class="dates">Sept 2008 - Sept 2010</div>
-        <ul>
-          <li>Developed new features for a customer-deployed client/server application, used by electrical engineers for project management and estimating</li>
-          <li>Designed and developed a custom CI server application, used for automating the creation of deployment packages to customers and quality assurance engineers</li>
-        </ul>
-      </div>
+        <article>
+          <h3>ADP Lifion</h3>
+          <p class="role">Technical Architect <span>Sep 2015 – Jan 2016</span></p>
+          <ul>
+            <li>Helped build an authorization service and evaluated Kafka and Samza for transaction data pipelines.</li>
+          </ul>
+        </article>
+      </section>
 
-      <div class="item">
-        <div class="company">Federated Payments</div>
-        <div class="position">Software Developer</div>
-        <div class="dates">Sept 2007 - April 2008</div>
-        <ul>
-          <li>Developed web based internal-use tools for customer management and telemarketing teams</li>
-        </ul>
-      </div>
+      <section id="earlier">
+        <h2>Earlier experience</h2>
+        <article>
+          <h3>Centris Group, LLC</h3>
+          <p class="role">Software Developer <span>Sep 2010 – Feb 2012</span></p>
+          <p class="role">Release Engineer <span>Apr 2008 – Sep 2008</span></p>
+          <p>Developed education software and automated builds and deployments for .NET web applications.</p>
+        </article>
 
-      <hr/>
-    </section>
+        <article>
+          <h3>ConEst Software Systems</h3>
+          <p class="role">Software Developer <span>Sep 2008 – Sep 2010</span></p>
+          <p>Developed electrical estimating tools and a custom CI server for packaging releases.</p>
+        </article>
 
-    {{ #show_projects_section }}
-    <section id="projects">
-      <h2>Additional Projects</h2>
-      <div class="item">
-        <div class="company">Annenberg Foundation</div>
-        <div class="position">Consultant/Developer</div>
-        <div class="dates">2008 - 2009</div>
-        <ul>
-          <li>Developed an end-to-end web-based solution for automating processes used by the company for tracking customers and contractors/consultants.</li>
-        </ul>
-      </div>
-      <div class="item">
-        <div class="company">Monome</div>
-        <div class="position">Consultant/Developer</div>
-        <div class="dates">2006 - 2008</div>
-        <ul>
-          <li>Created software used to interface between the company’s open source hardware devices and various music software packages over various protocols (USB, UDP and MIDI)</li>
-          <li>Code on Github: <a href="https://github.com/monome/monomeserial/tree/master/windows" target="_blank">https://github.com/monome/monomeserial/tree/master/windows</a></li>
-        </ul>
-      </div>
-      <hr/>
-    </section>
-    {{ /show_projects_section }}
-     
-    <section id="education">
-      <h2>Education</h2>
-      <div class="item">
-        <div class="company">Five Towns College</div>
-        <div class="position">Audio Engineering / Business Management</div>
-        <div class="dates">1998 - 2000</div>
-        <ul></ul>
-      </div>
-      <div class="item">
-        <div class="company">Stony Brook University</div>
-        <div class="position">Business Management</div>
-        <div class="dates">2000 - 2001</div>
-        <ul></ul>
-      </div>
-      <hr/>
-    </section>
+        <article>
+          <h3>Federated Payments</h3>
+          <p class="role">Software Developer <span>Sep 2007 – Apr 2008</span></p>
+          <p>Built internal web tools for customer management and telemarketing teams.</p>
+        </article>
+      </section>
 
-    <section id="sites">
-      <h2>Links</h2>
-      <div class="item">
-        <ul>
-          <li>LinkedIn: <a href="https://www.linkedin.com/in/daniel-battaglia-449375b/" target="_blank">linkedin.com/in/daniel-battaglia-449375b/</a></li>
-          <li>Github: <a href="https://github.com/daniel-bytes/" target="_blank">https://github.com/daniel-bytes/</a></li>
-          <li>Stack Overflow: <a href="http://stackoverflow.com/users/1335395/dbattaglia" target="_blank">http://stackoverflow.com/users/1335395/dbattaglia</a></li>
-          <li>Hacker News: <a href="https://news.ycombinator.com/user?id=dbattaglia" target="_blank">https://news.ycombinator.com/user?id=dbattaglia</a></li>
-        </ul>
-      </div>
-      <hr/>
-    </section>
+      {{ #show_projects_section }}
+      <section id="projects">
+        <h2>Additional projects</h2>
+        <article>
+          <h3>Annenberg Foundation</h3>
+          <p class="role">Consultant / Developer <span>2008 – 2009</span></p>
+          <p>Built a web application to track customers, contractors, and consultants.</p>
+        </article>
+        <article>
+          <h3>Monome</h3>
+          <p class="role">Consultant / Developer <span>2006 – 2008</span></p>
+          <p>Wrote <a href="https://github.com/monome/monomeserial/tree/master/windows">software</a>
+            to connect open-source music hardware to audio applications over USB, UDP, and MIDI.</p>
+        </article>
+      </section>
+      {{ /show_projects_section }}
+
+      <section id="education">
+        <h2>Education</h2>
+        <article>
+          <h3>Stony Brook University</h3>
+          <p class="role">Business Management <span>2000 – 2001</span></p>
+        </article>
+        <article>
+          <h3>Five Towns College</h3>
+          <p class="role">Audio Engineering / Business Management <span>1998 – 2000</span></p>
+        </article>
+      </section>
+    </main>
 
     <footer>
-      Check out the source code for this resume on Github: <a href="https://github.com/daniel-bytes/resume" target="_blank">https://github.com/daniel-bytes/resume</a>
+      <p>I wrote the <a href="https://github.com/daniel-bytes/resume">C++ HTTP server</a> behind this page from scratch. It runs on Render.</p>
+      <nav aria-label="Community profiles">
+        <a href="https://stackoverflow.com/users/1335395/dbattaglia">Stack Overflow</a>
+        <a href="https://news.ycombinator.com/user?id=dbattaglia">Hacker News</a>
+      </nav>
     </footer>
   </body>
 </html>
